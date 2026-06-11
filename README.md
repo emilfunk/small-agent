@@ -26,17 +26,23 @@ Solo founders do not need another blank chat box. They need an operator that kno
 - **Business operating mode** — prioritization, pipeline, SOPs, decisions, weekly review, and follow-up tracking.
 - **Local-first** — your workspace and memory live on your machine.
 
-## Install
+## Install small-agent
 
-### Easiest install for Mac/Linux
+### For non-technical Mac/Linux users
 
-Paste this into Terminal:
+Open Terminal, paste this command, then press Enter:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/emilfunk/small-agent/main/install.sh | bash
 ```
 
-The installer checks for Node.js 18+, installs it with Volta if needed, installs `small-agent`, then tells you the next command to run.
+When it finishes, start setup with:
+
+```bash
+small-agent init
+```
+
+The installer checks for Node.js 18+, installs it with Volta if needed, installs `small-agent`, then verifies the `small-agent` command works.
 
 ### Windows
 

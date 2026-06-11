@@ -46,3 +46,8 @@ GitHub:
 - Installer checks Node.js 18+, installs Node via Volta if missing, checks/installs tmux where possible, installs `small-agent`, and prints `small-agent init` as the next step.
 - Updated README with nontechnical install instructions and WSL guidance for Windows.
 - Next: push these files before sharing the raw GitHub install URL.
+
+## 2026-06-11 install docs wording
+
+- Clarified the README install section as "Install small-agent" with simple nontechnical instructions.
+- Added the post-install `small-agent init` step directly under the one-line installer.
