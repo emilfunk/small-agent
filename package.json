@@ -1,7 +1,7 @@
 {
   "name": "small-agent",
   "version": "0.1.0",
-  "description": "A founder-focused CLI wrapper around rho with onboarding for a tailored business workspace.",
+  "description": "A personal business operator for solo founders, powered by rho.",
   "type": "module",
   "bin": {
     "small-agent": "cli/small-agent.mjs",
@@ -12,9 +12,13 @@
   },
   "keywords": [
     "ai-agent",
+    "founder",
+    "solo-founder",
+    "personal-assistant",
+    "business-automation",
+    "operator",
     "rho",
-    "cli",
-    "wrapper"
+    "cli"
   ],
   "homepage": "https://github.com/emilfunk/small-agent#readme",
   "repository": {

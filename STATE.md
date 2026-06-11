@@ -22,3 +22,10 @@ GitHub:
 - Added `--no-onboarding` for unattended init and `onboard --force` to refresh the tailored workspace.
 - Updated README and package description for solo-founder positioning.
 - Verified with `npm test`, wrapper help, non-TTY onboarding failure path, and `npm pack --dry-run`.
+
+## 2026-06-11 repo polish
+
+- Added branded SVG banner at `assets/small-agent-banner.svg`.
+- Reworked README into a polished GitHub landing page with badges, founder positioning, quick start, onboarding details, and command summary.
+- Updated npm package description and keywords for discoverability.
+- Verified with `npm test` and `npm pack --dry-run`.
