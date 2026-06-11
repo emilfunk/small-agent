@@ -8,5 +8,8 @@
 - Verified with `npm test` and `node cli/small-agent.mjs --help`.
 
 Next:
-- Push to GitHub as `emilfunk/small-agent`.
 - Optionally publish to npm with `npm publish` after confirming package name availability.
+- If you want the upstream help text/config paths to say `small-agent` instead of `rho`/`~/.rho`, make a fork rather than a thin wrapper.
+
+GitHub:
+- Created and pushed `https://github.com/emilfunk/small-agent`.
