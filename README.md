@@ -28,11 +28,29 @@ Solo founders do not need another blank chat box. They need an operator that kno
 
 ## Install
 
+### Easiest install for Mac/Linux
+
+Paste this into Terminal:
+
 ```bash
-npm install -g small-agent
+curl -fsSL https://raw.githubusercontent.com/emilfunk/small-agent/main/install.sh | bash
 ```
 
-Requirements: Node.js 18+, `git`, and `tmux`.
+The installer checks for Node.js 18+, installs it with Volta if needed, installs `small-agent`, then tells you the next command to run.
+
+### Windows
+
+Use WSL/Ubuntu, then run the Mac/Linux installer command above. Native Windows is not recommended yet because the upstream agent uses `tmux`.
+
+### Manual install
+
+If you already have Node.js 18+:
+
+```bash
+npm install -g https://github.com/emilfunk/small-agent/archive/refs/heads/main.tar.gz
+```
+
+Requirements: Node.js 18+ and `tmux`.
 
 ## Quick start
 

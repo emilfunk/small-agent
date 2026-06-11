@@ -34,3 +34,15 @@ GitHub:
 
 - Rebuilt `assets/small-agent-banner.svg` with a split layout so the headline/subtitle no longer collide with the right-side card.
 - Render-checked locally with Chrome headless at 1280x640 and verified `npm test`.
+
+## 2026-06-11 install check
+
+- Installed `small-agent` globally from `github:emilfunk/small-agent` with npm.
+- Verified `small-agent --version` and `small --help` resolve successfully.
+
+## 2026-06-11 nontechnical installer
+
+- Added `install.sh` for one-line Mac/Linux installs from the GitHub tarball.
+- Installer checks Node.js 18+, installs Node via Volta if missing, checks/installs tmux where possible, installs `small-agent`, and prints `small-agent init` as the next step.
+- Updated README with nontechnical install instructions and WSL guidance for Windows.
+- Next: push these files before sharing the raw GitHub install URL.
