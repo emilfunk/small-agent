@@ -29,3 +29,8 @@ GitHub:
 - Reworked README into a polished GitHub landing page with badges, founder positioning, quick start, onboarding details, and command summary.
 - Updated npm package description and keywords for discoverability.
 - Verified with `npm test` and `npm pack --dry-run`.
+
+## 2026-06-11 banner fix
+
+- Rebuilt `assets/small-agent-banner.svg` with a split layout so the headline/subtitle no longer collide with the right-side card.
+- Render-checked locally with Chrome headless at 1280x640 and verified `npm test`.
