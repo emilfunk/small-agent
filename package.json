@@ -1,7 +1,7 @@
 {
   "name": "small-agent",
   "version": "0.1.0",
-  "description": "A small CLI wrapper around rho, an always-on personal AI agent.",
+  "description": "A founder-focused CLI wrapper around rho with onboarding for a tailored business workspace.",
   "type": "module",
   "bin": {
     "small-agent": "cli/small-agent.mjs",

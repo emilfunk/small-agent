@@ -13,3 +13,12 @@ Next:
 
 GitHub:
 - Created and pushed `https://github.com/emilfunk/small-agent`.
+
+## 2026-06-11 update
+
+- Added required interactive founder onboarding after `small-agent init`.
+- Added `small-agent onboard` / `small-agent onboarding` for re-running the questionnaire.
+- Onboarding now writes a founder profile, custom heartbeat prompt, and seed brain memories under `~/.rho/`.
+- Added `--no-onboarding` for unattended init and `onboard --force` to refresh the tailored workspace.
+- Updated README and package description for solo-founder positioning.
+- Verified with `npm test`, wrapper help, non-TTY onboarding failure path, and `npm pack --dry-run`.
