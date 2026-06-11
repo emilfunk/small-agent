@@ -1,0 +1,34 @@
+{
+  "name": "small-agent",
+  "version": "0.1.0",
+  "description": "A small CLI wrapper around rho, an always-on personal AI agent.",
+  "type": "module",
+  "bin": {
+    "small-agent": "cli/small-agent.mjs",
+    "small": "cli/small-agent.mjs"
+  },
+  "scripts": {
+    "test": "node cli/small-agent.mjs --version"
+  },
+  "keywords": [
+    "ai-agent",
+    "rho",
+    "cli",
+    "wrapper"
+  ],
+  "homepage": "https://github.com/emilfunk/small-agent#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/emilfunk/small-agent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/emilfunk/small-agent/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@rhobot-dev/rho": "^0.1.12"
+  }
+}
